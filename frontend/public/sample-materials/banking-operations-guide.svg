@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <rect width="800" height="520" fill="#f8fafc"/>
+  <rect width="800" height="92" fill="#0a162b"/>
+  <rect y="92" width="800" height="6" fill="#0d9488"/>
+  <text x="42" y="42" fill="#5eead4" font-size="12" font-weight="700" letter-spacing="2">BANKSMART LMS · REFERENCE SHEET · BNK-OPS-101</text>
+  <text x="42" y="72" fill="#ffffff" font-size="24" font-weight="700">Maker-Checker &amp; Dual-Custody Controls Guide</text>
+  <rect x="40" y="128" width="345" height="170" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="40" y="128" width="345" height="36" rx="10" fill="#eef2f9"/>
+  <text x="58" y="152" fill="#0a162b" font-size="14" font-weight="700">1. Dual-Custody Vault Standard</text>
+  <text x="58" y="188" fill="#334155" font-size="13">• Two authorized officers jointly open vaults.</text>
+  <text x="58" y="216" fill="#334155" font-size="13">• Inspect physical seals &amp; log timestamps.</text>
+  <text x="58" y="244" fill="#334155" font-size="13">• Escalate discrepancies immediately to</text>
+  <text x="70" y="264" fill="#334155" font-size="13">the Branch Manager Incident Register.</text>
+  <rect x="415" y="128" width="345" height="170" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="415" y="128" width="345" height="36" rx="10" fill="#f0fdfa"/>
+  <text x="433" y="152" fill="#0f766e" font-size="14" font-weight="700">2. Maker-Checker Workflow</text>
+  <text x="433" y="188" fill="#334155" font-size="13">• Maker initiates entry &amp; attaches proof.</text>
+  <text x="433" y="216" fill="#334155" font-size="13">• Checker independently verifies details.</text>
+  <text x="433" y="244" fill="#334155" font-size="13">• Same employee can NEVER act as both</text>
+  <text x="445" y="264" fill="#334155" font-size="13">Maker and Checker on one transaction.</text>
+  <rect x="40" y="324" width="720" height="122" rx="10" fill="#0f172a"/>
+  <text x="64" y="358" fill="#5eead4" font-size="14" font-weight="700">3. End-of-Day Branch Reconciliation Checklist</text>
+  <text x="64" y="388" fill="#e2e8f0" font-size="13">✓ Teller drawer cash balanced against core ledger totals      ✓ Suspense &amp; sundry exceptions logged</text>
+  <text x="64" y="416" fill="#e2e8f0" font-size="13">✓ High-value vouchers archived with dual sign-off             ✓ Unresolved items &gt;24h escalated to Ops</text>
+  <text x="40" y="488" fill="#64748b" font-size="12">Synthetic educational training artifact generated for BankSmart LMS demonstration. Not a live banking manual.</text>
+</svg>

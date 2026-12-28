@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <rect width="800" height="520" fill="#f8fafc"/>
+  <rect width="800" height="92" fill="#115e59"/>
+  <rect y="92" width="800" height="6" fill="#14b8a6"/>
+  <text x="42" y="42" fill="#ccfbf1" font-size="12" font-weight="700" letter-spacing="2">BANKSMART LMS · AML QUICK SHEET · AML-AWR-202</text>
+  <text x="42" y="72" fill="#ffffff" font-size="24" font-weight="700">AML Stages, Red Flags &amp; No-Tipping-Off Rule</text>
+  <rect x="40" y="128" width="225" height="142" rx="10" fill="#0a162b"/>
+  <text x="60" y="162" fill="#2dd4bf" font-size="13" font-weight="700">STAGE 1 · PLACEMENT</text>
+  <text x="60" y="194" fill="#e2e8f0" font-size="13">Introducing illicit funds</text>
+  <text x="60" y="216" fill="#e2e8f0" font-size="13">via structured deposits</text>
+  <text x="60" y="238" fill="#e2e8f0" font-size="13">or cash-heavy fronts.</text>
+  <rect x="288" y="128" width="225" height="142" rx="10" fill="#1a315d"/>
+  <text x="308" y="162" fill="#5eead4" font-size="13" font-weight="700">STAGE 2 · LAYERING</text>
+  <text x="308" y="194" fill="#e2e8f0" font-size="13">Moving funds rapidly</text>
+  <text x="308" y="216" fill="#e2e8f0" font-size="13">across accounts to</text>
+  <text x="308" y="238" fill="#e2e8f0" font-size="13">obscure audit origin.</text>
+  <rect x="535" y="128" width="225" height="142" rx="10" fill="#0f766e"/>
+  <text x="555" y="162" fill="#ccfbf1" font-size="13" font-weight="700">STAGE 3 · INTEGRATION</text>
+  <text x="555" y="194" fill="#f0fdfa" font-size="13">Reintroducing funds as</text>
+  <text x="555" y="216" fill="#f0fdfa" font-size="13">seemingly legitimate</text>
+  <text x="555" y="238" fill="#f0fdfa" font-size="13">business assets.</text>
+  <rect x="40" y="302" width="720" height="148" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="64" y="336" fill="#991b1b" font-size="15" font-weight="700">CRITICAL: NO TIPPING OFF POLICY</text>
+  <text x="64" y="368" fill="#7f1d1d" font-size="13">• NEVER inform or hint to a customer that an internal AML escalation is underway.</text>
+  <text x="64" y="396" fill="#7f1d1d" font-size="13">• Record ONLY objective, verifiable facts: dates, amounts, and account references.</text>
+  <text x="64" y="424" fill="#7f1d1d" font-size="13">• Escalate strictly through confidential internal compliance reporting channels.</text>
+  <text x="40" y="488" fill="#64748b" font-size="12">Synthetic demo reference sheet for BankSmart LMS compliance education.</text>
+</svg>

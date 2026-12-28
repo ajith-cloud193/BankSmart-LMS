@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <rect width="800" height="520" fill="#f8fafc"/>
+  <rect width="800" height="92" fill="#1e3a5f"/>
+  <rect y="92" width="800" height="6" fill="#2dd4bf"/>
+  <text x="42" y="42" fill="#99f6e4" font-size="12" font-weight="700" letter-spacing="2">BANKSMART LMS · INFOSEC CHECKLIST · CYB-SEC-301</text>
+  <text x="42" y="72" fill="#ffffff" font-size="24" font-weight="700">Zero-Trust Workplace &amp; Phishing Defense Checklist</text>
+  <rect x="40" y="130" width="720" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="68" y="160" fill="#0a162b" font-size="15" font-weight="700">1. Verify Urgent Requests Out-of-Band</text>
+  <text x="68" y="185" fill="#475569" font-size="13">Confirm executive wire requests or credential resets using a known official directory phone number.</text>
+  <rect x="40" y="218" width="720" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="68" y="248" fill="#0a162b" font-size="15" font-weight="700">2. Protect Passwords &amp; MFA One-Time Codes</text>
+  <text x="68" y="273" fill="#475569" font-size="13">Legitimate IT support will NEVER request your password, token, or multi-factor passcode.</text>
+  <rect x="40" y="306" width="720" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="68" y="336" fill="#0a162b" font-size="15" font-weight="700">3. Lock Workstations &amp; Block Unapproved USBs</text>
+  <text x="68" y="361" fill="#475569" font-size="13">Always press Win+L / Ctrl+Cmd+Q before leaving your desk; never connect personal USB media.</text>
+  <rect x="40" y="394" width="720" height="62" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="68" y="430" fill="#0f766e" font-size="14" font-weight="700">4. Report Suspicious Links or Lost Devices Immediately via the Security Hotline</text>
+  <text x="40" y="488" fill="#64748b" font-size="12">Synthetic demo material for BankSmart LMS Cybersecurity Awareness training.</text>
+</svg>

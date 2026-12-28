@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+**/.env
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Uploads (keep folder structure via .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Coverage & tests
+coverage/
+**/coverage/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Prisma generated local artifacts
+prisma/*.db
+prisma/*.db-journal
