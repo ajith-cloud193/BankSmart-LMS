@@ -112,3 +112,29 @@ You can also use the **One-Click Role Demo Login** buttons right on the login sc
 - [Project Overview](docs/PROJECT_OVERVIEW.md)
 - [Database Design](docs/DATABASE_DESIGN.md)
 - [API Documentation](docs/API_DOCUMENTATION.md)
+
+## Development & Contribution Guidelines
+
+### Project Structure
+- `frontend/` - React frontend application
+- `backend/` - Backend API services
+- `database/` - Database configuration and resources
+- `docs/` - Project documentation
+- `tests/` - Application test files
+
+### Git Workflow
+1. Create a feature branch from master.
+2. Make focused code or documentation changes.
+3. Review changes before committing.
+4. Use meaningful commit messages.
+5. Push the feature branch to GitHub.
+6. Create a Pull Request for review.
+7. Merge approved changes into master.
+
+### Pull Request Checklist
+- [ ] Changes are related to the PR description.
+- [ ] Existing functionality is preserved.
+- [ ] No real customer data or credentials are included.
+- [ ] Relevant tests are completed.
+- [ ] Documentation is updated when necessary.
+
