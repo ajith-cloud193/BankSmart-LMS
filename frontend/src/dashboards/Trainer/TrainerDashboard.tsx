@@ -55,9 +55,12 @@ export const TrainerDashboard: React.FC = () => {
               </p>
             </div>
           </div>
-          <Link to="/courses" className="btn-primary bg-amber-700 hover:bg-amber-800 shrink-0 text-xs">
-            Review Drafts <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
+          <Link
+  to="/courses"
+  className="btn-primary bg-amber-700 hover:bg-amber-800 shrink-0 text-xs"
+>
+  Review Drafts <ArrowRight className="h-3.5 w-3.5" />
+</Link>
         </div>
       )}
 
